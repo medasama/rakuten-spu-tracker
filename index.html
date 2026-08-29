@@ -956,6 +956,7 @@ const SERVICES = [
   {id:'toushin',  name:'投資信託',                note:'当月3万円以上・ポイント利用要', mult:0.5, cap:2000, defaultActive:true},
   {id:'usstock',  name:'米国株式（円貨決済）',    note:'当月3万円以上・積立/無料ETF除く', mult:0.5, cap:2000, defaultActive:false},
   {id:'books',    name:'楽天ブックス',            note:'1回3,000円以上',               mult:0.5, cap:500,  defaultActive:false},
+  {id:'travel',   name:'楽天トラベル利用',        note:'',                             mult:1,   cap:1000, defaultActive:false},
   {id:'fashion',  name:'Rakuten Fashionアプリ',   note:'',                             mult:0.5, cap:1000, defaultActive:false},
 ];
 const MAX_MULT = SERVICES.reduce((s,x)=>s+x.mult,0);
